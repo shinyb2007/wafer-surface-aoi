@@ -18,9 +18,6 @@ wafer-surface-aoi/
 │   ├── step/              # base plate, camera arm, post, full stand
 │   ├── stl/               # print-ready meshes
 │   └── render.png
-├── docs/
-│   ├── demo/              # demo video
-│   └── ipr_novelty_notes.md
 ├── results/
 │   ├── annotated/         # images with red boxes
 │   └── inspection_log.csv
